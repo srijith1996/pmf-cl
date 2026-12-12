@@ -1,0 +1,13 @@
+# Versions used to produce the results in the paper (Python 3.10).
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+
+# Mammoth continual-learning framework, pinned to the commit PMF-CL was developed against.
+# It is installed in editable mode because its wheel omits the framework sources;
+# pip checks it out under $VIRTUAL_ENV/src/mammoth. (The PyPI package called
+# "mammoth" is an unrelated project.)
+-e git+https://github.com/aimagelab/mammoth.git@ea967c34ac56d97d52e4baeb82274169cdface6e#egg=mammoth
